@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+.outbox/
+.aws-sam/
+.pytest_cache/
+samconfig.toml
